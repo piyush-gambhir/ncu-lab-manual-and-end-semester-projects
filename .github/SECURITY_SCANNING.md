@@ -1,6 +1,6 @@
 # Security scanning
 
-CodeQL checks the supported source languages and GitHub Actions. Ruff 0.17.3 checks Python and
+CodeQL checks the supported source languages and GitHub Actions. Ruff 0.17.6 checks Python and
 notebooks without executing examples or requiring provider credentials.
 
 Piyush confirmed revocation of the historical Hugging Face token on 2026-10-29. GitHub secret

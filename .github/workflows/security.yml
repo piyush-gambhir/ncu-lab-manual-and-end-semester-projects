@@ -56,7 +56,7 @@ jobs:
           persist-credentials: false
       - uses: astral-sh/ruff-action@278981a28ce3188b1e39527901f38254bf3aac89
         with:
-          version: 0.17.3
+          version: 0.17.6
           args: check --select S --output-format github .
   security:
     name: Security checks
